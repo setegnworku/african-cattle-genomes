@@ -1,0 +1,273 @@
+WEBVTT
+
+1
+00:00:06.800 --> 00:00:14.800
+This is African Cattle Genomes in one film: the seven lessons of the series, one after the other.
+
+2
+00:00:14.800 --> 00:00:28.133
+We follow the genome of an African dairy cow, from wild cattle to a small farm today, and ask one question: which genomic evaluation ranks these cows and bulls best?
+
+3
+00:00:28.133 --> 00:00:33.900
+… Charts from a simulation are labelled simulated; made-up numbers are labelled illustrations.
+
+4
+00:00:35.633 --> 00:00:39.867
+Part one: three kinds of DNA in one cow.
+
+5
+00:00:39.867 --> 00:00:49.267
+In East Africa, most recorded dairy cows are crosses of an exotic breed, such as Holstein, with East African zebu.
+
+6
+00:00:49.267 --> 00:00:59.133
+That is a cross between subspecies: humpless Bos taurus and humped Bos indicus, whose wild ancestors separated about 250,000 years ago.
+
+7
+00:00:59.133 --> 00:01:07.133
+… The zebu side is itself a mixture, about 75 percent indicine and 25 percent African taurine.
+
+8
+00:01:07.133 --> 00:01:17.000
+… So a crossbred cow carries three kinds of DNA: European taurine in blue, African taurine in orange, indicine in green.
+
+9
+00:01:17.000 --> 00:01:31.533
+Because African taurine looks like European DNA, a perfect taurine-or-indicine call in our simulated test reports an F1 cow as about 63 percent taurine, although she is only 50 percent exotic.
+
+10
+00:01:33.267 --> 00:01:36.333
+Part two: the history behind them.
+
+11
+00:01:36.333 --> 00:01:48.667
+Taurine cattle were domesticated in the Near East about 10,500 years ago, and indicine cattle in South Asia about 9,000 to 8,000 years ago.
+
+12
+00:01:48.667 --> 00:02:01.500
+… About 8,000 years ago, taurine cattle entered Africa: the split between African and European taurine, and the reason we need three origins, not two.
+
+13
+00:02:01.500 --> 00:02:10.733
+Zebu came much later, in two main waves about 2,200 and 770 years ago, and mostly as bulls.
+
+14
+00:02:10.733 --> 00:02:16.900
+… So African zebu today carry indicine Y chromosomes but taurine mitochondria.
+
+15
+00:02:16.900 --> 00:02:26.133
+Once two populations split, they slowly drift apart, and geneticists measure the gap with a score called Fst.
+
+16
+00:02:26.133 --> 00:02:34.367
+For African and European taurine, a simple formula gives 0.074. … Our msprime runs gave 0.073.
+
+17
+00:02:36.100 --> 00:02:43.467
+Part three: giving the history its numbers. A simulation is like a recipe: it needs exact amounts.
+
+18
+00:02:43.467 --> 00:02:50.833
+How many breeding animals did each population have? When did populations split, and when did they mix?
+
+19
+00:02:50.833 --> 00:02:59.067
+Our first model has 16 populations and about 80 such numbers. … Some numbers we measure in today's genomes.
+
+20
+00:02:59.067 --> 00:03:01.667
+Some we take from published studies.
+
+21
+00:03:01.667 --> 00:03:09.900
+For uncertain ones, we try a low and a high value, and check that the answer stays the same.
+
+22
+00:03:09.900 --> 00:03:12.933
+But one measurement can hide two causes.
+
+23
+00:03:12.933 --> 00:03:22.467
+A recent split of small populations, and an old split of large ones, give the same Fst, a difference score of 0.074.
+
+24
+00:03:22.467 --> 00:03:28.967
+… Genetic diversity tells them apart: it is four times higher in the large populations.
+
+25
+00:03:28.967 --> 00:03:39.800
+… For the numbers that matter most, we run the simulation thousands of times and keep the runs whose genomes look most like real cattle.
+
+26
+00:03:39.800 --> 00:03:41.900
+This is approximate Bayesian computation.
+
+27
+00:03:43.633 --> 00:03:50.900
+Part four moves from time to space. East African dairy farms do not share one climate.
+
+28
+00:03:50.900 --> 00:03:57.700
+Some are on the hot, humid coast, some in cool highlands, some on dry plains.
+
+29
+00:03:57.700 --> 00:04:03.600
+And the climate changes slowly across the land. We call that a gradient.
+
+30
+00:04:03.600 --> 00:04:12.200
+Five things matter most for cattle: heat, rain, altitude, tsetse flies, which spread a serious cattle disease, and ticks.
+
+31
+00:04:12.200 --> 00:04:19.900
+Heat is measured with the temperature–humidity index, THI. Above about 72, a dairy cow starts to suffer.
+
+32
+00:04:19.900 --> 00:04:25.800
+… A coastal farm at 30 degrees and 60 percent humidity reaches 79.8.
+
+33
+00:04:25.800 --> 00:04:31.233
+… A highland farm at 18 degrees and 70 percent reaches 63.3.
+
+34
+00:04:31.233 --> 00:04:39.400
+… And cattle genes follow the same map: zebu ancestry is highest where it is hot and dry.
+
+35
+00:04:41.133 --> 00:04:46.333
+This is what makes African dairy data different. First, the farms vary in space.
+
+36
+00:04:46.333 --> 00:04:54.133
+In the Tanzanian data, most herds keep a single cow, so a farm's effect cannot be told apart from its cow.
+
+37
+00:04:54.133 --> 00:05:00.467
+But neighbouring farms share climate, feed and disease, so a model can borrow information from the neighbours.
+
+38
+00:05:00.467 --> 00:05:04.933
+That is a spatial field. Second, the cows vary in their genomes.
+
+39
+00:05:04.933 --> 00:05:12.000
+Each cow is a mosaic of three origins, and the same gene may work differently depending on its origin.
+
+40
+00:05:12.000 --> 00:05:13.867
+Third, the two come together.
+
+41
+00:05:13.867 --> 00:05:20.567
+Genes change across the same map as the climate, so a model can mistake one for the other.
+
+42
+00:05:20.567 --> 00:05:27.633
+And the best cow on a cool highland farm may not be the best on a hot, dry farm.
+
+43
+00:05:27.633 --> 00:05:36.567
+As far as we know, no method yet handles all of this together, and none is built into standard breeding software such as ASReml.
+
+44
+00:05:36.567 --> 00:05:45.867
+There is not even a tested way to estimate the parameters of such a model, the variances of the field and of each origin, together.
+
+45
+00:05:45.867 --> 00:05:49.567
+That is the gap this work sets out to fill.
+
+46
+00:05:51.300 --> 00:06:00.700
+Part five: how G×E is born. The neutral scenario, N0, is the control: an allele has the same effect everywhere.
+
+47
+00:06:00.700 --> 00:06:06.800
+The adaptive scenario, A1, adds selection that depends on where an animal lives.
+
+48
+00:06:06.800 --> 00:06:14.333
+Take two areas, one hot and one cool, with 500 animals each and one percent migration.
+
+49
+00:06:14.333 --> 00:06:20.433
+… Without selection, an indicine heat-tolerance allele drifts, and the areas stay similar.
+
+50
+00:06:20.433 --> 00:06:32.667
+With selection of five percent, it rises to about 0.84 in the hot area and falls to about 0.16 in the cool area, and stays there.
+
+51
+00:06:32.667 --> 00:06:37.867
+… Home against away, the ranking reverses. That crossing is G×E.
+
+52
+00:06:39.600 --> 00:06:41.833
+Part six: adaptation happened twice.
+
+53
+00:06:41.833 --> 00:06:50.367
+Old adaptation ran for thousands of years: nature selected for heat tolerance, disease resistance and survival on poor feed.
+
+54
+00:06:50.367 --> 00:06:58.000
+It is slow: in an illustrative example, half the distance to the optimum takes about 290 generations.
+
+55
+00:06:58.000 --> 00:07:03.833
+… Recent adaptation is two centuries of breeding for one target, more milk.
+
+56
+00:07:03.833 --> 00:07:13.700
+It is fast, and it moves other traits too: in a made-up example, heat tolerance falls by 0.052 standard deviations per generation.
+
+57
+00:07:13.700 --> 00:07:23.567
+… A crossbred cow carries both histories, so the effect of an allele can depend on its origin and on the farm.
+
+58
+00:07:25.300 --> 00:07:41.133
+Part seven joins the pieces into one simulation, in three layers: the deep demography in msprime, gradients and natural selection in SLiM, and breeds, farms, records and chips in AlphaSimR and our farm simulator.
+
+59
+00:07:41.133 --> 00:07:47.167
+One tree sequence carries the true origin of every piece of every genome.
+
+60
+00:07:47.167 --> 00:08:02.533
+With the truth known, we test GBLUP, the breed-proportion model, and breed of origin with two or three origins, with true and with inferred origin, and judge them by accuracy, bias and dispersion.
+
+61
+00:08:02.533 --> 00:08:04.867
+The first paper comes first.
+
+62
+00:08:04.867 --> 00:08:22.067
+Once the methods are developed, the three-origin breed-of-origin model and the spatial models of our smallholder work will be integrated into AGENES, the African Animal Genetics Evaluation System, which does not yet include breed-of-origin or spatial effects.
+
+63
+00:08:22.067 --> 00:08:32.767
+For African dairy cattle, these are the methods that matter most: crossbred cows with three origins, on small farms in very different environments.
+
+64
+00:08:34.500 --> 00:08:40.933
+Why does this matter for farmers? The simulation does not change a farm by itself.
+
+65
+00:08:40.933 --> 00:08:58.067
+Farmers gain when AGENES runs these methods and ranks their bulls and cows: fair rankings across breed composition, the right bull for each farm, more milk and fewer losses, and local heat and disease tolerance kept as the climate warms.
+
+66
+00:08:58.067 --> 00:09:04.067
+The first extra milk comes four to five years after a method is adopted.
+
+67
+00:09:04.067 --> 00:09:16.067
+… That is the whole series in one film: from three kinds of DNA to one simulation that tests the models, and AGENES to bring them to farmers.
+
+68
+00:09:16.067 --> 00:09:20.300
+Simulate the history. Test the models. Breed for every farm.
